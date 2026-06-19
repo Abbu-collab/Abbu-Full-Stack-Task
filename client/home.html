@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav class="header">
+      <div class="logo"><strong>My Dashboard</strong></div>
+      <button class="logout-button" onclick="logout()">Logout</button>
+    </nav>
+    <div class="main">
+      <div class="card">
+        <h1 id="welcome"></h1>
+        <p class="success">Login Successful</p>
+        <p class="description">Welcome to your dashboard. Your account has been successfully authenticated.</p>
+        <div class="info">
+          <h3>Assignment Features Completed</h3>
+          <ul>
+            <li>User Registration</li>
+            <li>User Login</li>
+            <li>Duplicate Email Validation</li>
+            <li>Logout Functionality</li>
+            <li>Email Format Validation</li>
+            <li>Password Strength Validation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+      if (!loggedInUser) window.location.href = "index.html";
+      document.getElementById("welcome").innerText = "Welcome, " + loggedInUser.fullName;
+    </script>
+  </body>
+</html>

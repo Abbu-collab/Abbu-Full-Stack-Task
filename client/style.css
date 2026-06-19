@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 380px;
+  max-width: 90%;
+  padding: 30px;
+  margin: 80px auto;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+}
+
+h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+p {
+  text-align: center;
+  margin-top: 15px;
+}
+
+a {
+  color: #2563eb;
+}
+
+.header {
+  background: #2563eb;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.logout-button {
+  width: auto;
+  padding: 8px 15px;
+  background: white;
+  color: #2563eb;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 85vh;
+}
+
+.card {
+  width: 600px;
+  max-width: 90%;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card h1 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.success {
+  color: green;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.description {
+  margin-bottom: 20px;
+}
+
+.info {
+  padding: 15px;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.info ul {
+  padding-left: 20px;
+}
